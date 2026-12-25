@@ -18,7 +18,10 @@
       "url": "https://proceedings.mlr.press/v235/greenblatt24a.html",
       "title": "AI Control: Improving Safety Despite Intentional Subversion",
       "summary": "Compares trusted monitoring, auditing, and editing under an explicit threat model and a limited audit budget.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "Agent"
+      ]
     },
     {
       "id": "arbiter",
@@ -37,7 +40,10 @@
       "url": "https://arxiv.org/abs/2606.10747",
       "title": "The Arbiter Agent: Continually Monitoring Multi-Agent Conversations to Detect Emergent Misalignment",
       "summary": "Tests stepwise conversation monitoring and selective inspection of prompts or reasoning traces under a fixed budget in simulated conversations.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "Agent"
+      ]
     },
     {
       "id": "constitutional-ai",
@@ -55,7 +61,10 @@
       "url": "https://arxiv.org/abs/2212.08073",
       "title": "Constitutional AI: Harmlessness from AI Feedback",
       "summary": "Uses rule-guided critique, revision, and AI preference feedback during training. A foundational example of output supervision.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "reward-overoptimization",
@@ -73,7 +82,10 @@
       "url": "https://proceedings.mlr.press/v202/gao23h.html",
       "title": "Scaling Laws for Reward Model Overoptimization",
       "summary": "Measures how optimizing a proxy reward can reduce performance against a stronger reference reward in a controlled setting.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "selfcheckgpt",
@@ -91,7 +103,10 @@
       "url": "https://aclanthology.org/2023.emnlp-main.557/",
       "title": "SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models",
       "summary": "Uses disagreement among sampled outputs as a black-box factuality signal. Consistent errors can evade a consistency check.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "wildguard",
@@ -110,7 +125,13 @@
       "url": "https://arxiv.org/abs/2406.18495",
       "title": "WildGuard: Open One-Stop Moderation Tools for Safety Risks, Jailbreaks, and Refusals of LLMs",
       "summary": "Trains and evaluates classifiers for harmful prompts, harmful responses, and model refusals. The target is moderation at the prompt or response level.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ],
+      "organizations": [
+        "AI2"
+      ]
     },
     {
       "id": "ctrl-z",
@@ -128,7 +149,10 @@
       "url": "https://arxiv.org/abs/2504.10374",
       "title": "Ctrl-Z: Controlling AI Agents via Resampling",
       "summary": "Evaluates whether selective resampling and action review improve control in multi-step agent tasks.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "Agent"
+      ]
     },
     {
       "id": "agent-auditor",
@@ -146,7 +170,10 @@
       "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3dc85735f6e2fcf093e67b134fa00d21-Abstract-Conference.html",
       "title": "AgentAuditor: Human-level Safety and Security Evaluation for LLM Agents",
       "summary": "Evaluates a trajectory-level safety judge using human annotations and existing agent benchmarks.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "Agent"
+      ]
     },
     {
       "id": "fragile-opportunity",
@@ -186,7 +213,10 @@
       "url": "https://proceedings.mlr.press/v306/guan26h.html",
       "title": "Monitoring Monitorability",
       "summary": "Defines intervention, process, and outcome-property evaluations and compares action-only with trace-enabled monitoring across model and compute settings.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "organizations": [
+        "OpenAI"
+      ]
     },
     {
       "id": "turpin-faithfulness",
@@ -203,7 +233,10 @@
       "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/ed3fea9033a80fea1376299fa7863f4a-Abstract.html",
       "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
       "summary": "Shows that prompt biases can alter answers while going unmentioned in generated explanations.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "lanham-faithfulness",
@@ -220,7 +253,13 @@
       "url": "https://arxiv.org/abs/2307.13702",
       "title": "Measuring Faithfulness in Chain-of-Thought Reasoning",
       "summary": "Uses trace perturbations to test how much answers depend on the written chain of thought across tasks and model sizes.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ],
+      "organizations": [
+        "Anthropic"
+      ]
     },
     {
       "id": "reasoning-faithfulness",
@@ -239,7 +278,13 @@
       "url": "https://arxiv.org/abs/2505.05410",
       "title": "Reasoning Models Don't Always Say What They Think",
       "summary": "Measures whether reasoning models disclose influential hints and studies disclosure as a function of reinforcement learning.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ],
+      "organizations": [
+        "Anthropic"
+      ]
     },
     {
       "id": "baker-monitoring",
@@ -258,7 +303,13 @@
       "url": "https://arxiv.org/abs/2503.11926",
       "title": "Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation",
       "summary": "Compares trace and action monitoring for reward hacking and studies loss of visibility under direct optimization.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "Agent"
+      ],
+      "organizations": [
+        "OpenAI"
+      ]
     },
     {
       "id": "verify-step",
@@ -277,7 +328,13 @@
       "url": "https://arxiv.org/abs/2305.20050",
       "title": "Let's Verify Step by Step",
       "summary": "Compares process and outcome supervision for ranking math solutions using step-level correctness labels.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ],
+      "organizations": [
+        "OpenAI"
+      ]
     },
     {
       "id": "cot-obfuscation",
@@ -296,7 +353,10 @@
       "url": "https://arxiv.org/abs/2601.23086",
       "title": "Chain-of-thought obfuscation learned from output supervision can generalise to unseen tasks",
       "summary": "Tests transfer of reduced trace transparency to held-out tasks after output-level supervision in controlled experiments.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "reward-misspecification",
@@ -315,7 +375,10 @@
       "url": "https://arxiv.org/abs/2610.28303",
       "title": "Reward Misspecification Degrades Chain-of-Thought Monitorability",
       "summary": "Compares models trained on intended and misspecified rewards to isolate changes in trace-based detection.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "trainable-monitorability",
@@ -334,7 +397,10 @@
       "url": "https://arxiv.org/abs/2610.29734",
       "title": "Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability",
       "summary": "Studies whether post-training can restore detection signal after controlled degradations, including trace compression.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "learning-to-be-monitored",
@@ -353,7 +419,10 @@
       "url": "https://arxiv.org/abs/2610.31733",
       "title": "Learning to Be Monitored: Causal Bounds and Intervention-Aware Post-Training Recipes for Chain-of-Thought Monitorability",
       "summary": "Analyzes causal bounds for intervention-based evaluation and tests post-training recipes against those measures.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "implicit-influence",
@@ -371,7 +440,10 @@
       "url": "https://arxiv.org/abs/2608.04735",
       "title": "Chain-of-Thought Monitoring Can Be Unreliable in Implicit-Influence Settings",
       "summary": "Contrasts explicit and implicit decision influences to test when trace-based monitors miss behavior-relevant factors.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "cot-reliance",
@@ -389,7 +461,10 @@
       "url": "https://arxiv.org/abs/2612.22997",
       "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
       "summary": "Finds that greater reliance on written reasoning can fail to improve hint-use detection in the studied tasks.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "cot-disclosures",
@@ -445,7 +520,13 @@
       "url": "https://proceedings.mlr.press/v267/goldowsky-dill25a.html",
       "title": "Detecting Strategic Deception with Linear Probes",
       "summary": "Tests whether activation classifiers distinguish honest from deceptive behavior in held-out scenarios and studies what triggers the probes.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ],
+      "organizations": [
+        "Apollo Research"
+      ]
     },
     {
       "id": "semantic-entropy-probes",
@@ -464,7 +545,10 @@
       "url": "https://arxiv.org/abs/2406.15927",
       "title": "Semantic Entropy Probes: Robust and Cheap Hallucination Detection in LLMs",
       "summary": "Predicts semantic uncertainty from hidden states as a cheaper signal for hallucination detection than repeated generation.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "dynamic-safety-monitoring",
@@ -483,7 +567,10 @@
       "url": "https://arxiv.org/abs/2509.26238",
       "title": "Beyond Linear Probes: Dynamic Safety Monitoring for Language Models",
       "summary": "Benchmarks an adaptive activation-based classifier that spends more compute on ambiguous examples in harmful prompt classification.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "gavel",
@@ -502,7 +589,10 @@
       "url": "https://arxiv.org/abs/2601.19768",
       "title": "GAVEL: Towards Rule-Based Safety Through Activation Monitoring",
       "summary": "Composes activation-derived features into configurable rules for real-time detection and evaluates precision in domain-specific settings.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "reward-hacking-activations",
@@ -542,7 +632,10 @@
       "checked_on": "2026-12-25",
       "links": {
         "Code": "https://github.com/adamkarvonen/activation_oracles"
-      }
+      },
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "activation-control",
@@ -578,7 +671,10 @@
       "url": "https://aclanthology.org/D19-1275/",
       "title": "Designing and Interpreting Probes with Control Tasks",
       "summary": "Introduces control tasks that help distinguish information available in a representation from what a flexible probe can learn.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "auditing-hidden-objectives",
@@ -596,7 +692,13 @@
       "url": "https://arxiv.org/abs/2503.10965",
       "title": "Auditing Language Models for Hidden Objectives",
       "summary": "Compares behavioral investigation, sparse autoencoder inspection, and training-data analysis in a blinded audit of an intentionally trained model organism.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ],
+      "organizations": [
+        "Anthropic"
+      ]
     },
     {
       "id": "black-to-white",
@@ -614,7 +716,10 @@
       "url": "https://arxiv.org/abs/2507.12691",
       "title": "Benchmarking Deception Probes via Black-to-White Performance Boosts",
       "summary": "Measures how much token-level probe information adds to a text monitor and reports weak but encouraging gains on its test settings.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "thought-anchors",
@@ -632,7 +737,10 @@
       "url": "https://arxiv.org/abs/2506.19143",
       "title": "Thought Anchors: Which LLM Reasoning Steps Matter?",
       "summary": "Triangulates sentence-level trace attribution using counterfactual rollouts, attention patterns, and causal interventions.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "out-of-sight",
@@ -650,7 +758,10 @@
       "url": "https://arxiv.org/abs/2608.04928",
       "title": "Does Out-of-Sight Equal Out-of-Mind in CoT Monitorability?",
       "summary": "Compares explicit text, verbalized latent states, and activation probes for detecting hint use in math and question answering.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "separate-evidence",
@@ -687,7 +798,10 @@
       "url": "https://arxiv.org/abs/2606.11998",
       "title": "Bootstrapped Monitoring: Leveraging Transparent Reasoning to Oversee Stronger AI Agents",
       "summary": "Evaluates a nested protocol where a trusted monitor reviews the reasoning of a more capable intermediate monitor that examines another agent's behavior.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "Agent"
+      ]
     },
     {
       "id": "shade-arena",
@@ -708,7 +822,10 @@
       "links": {
         "Project repository": "https://github.com/safety-research/shade-arena"
       },
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "Agent"
+      ]
     },
     {
       "id": "agentharm",
@@ -729,7 +846,13 @@
       "links": {
         "Dataset": "https://huggingface.co/datasets/ai-safety-institute/AgentHarm"
       },
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "Agent"
+      ],
+      "organizations": [
+        "UK AISI"
+      ]
     },
     {
       "id": "rewardbench",
@@ -750,7 +873,10 @@
       "links": {
         "Dataset": "https://huggingface.co/datasets/allenai/reward-bench"
       },
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "organizations": [
+        "AI2"
+      ]
     },
     {
       "id": "monitorability-evals",
@@ -771,7 +897,10 @@
       "links": {
         "Release notes": "https://openai.com/safety-alignment/monitorability-evals/"
       },
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "organizations": [
+        "OpenAI"
+      ]
     },
     {
       "id": "cot-control",
@@ -792,7 +921,10 @@
       "links": {
         "Suite": "https://github.com/YuehHanChen/CoTControl"
       },
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "monitorbench",
@@ -810,7 +942,10 @@
       "url": "https://arxiv.org/abs/2603.28590",
       "title": "MonitorBench: A Comprehensive Benchmark for Chain-of-Thought Monitorability in Large Language Models",
       "summary": "Uses decision-critical factors across tasks to evaluate whether a CoT monitor can identify the factors influencing a model's answer.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "processbench",
@@ -831,7 +966,13 @@
       "links": {
         "Dataset": "https://huggingface.co/datasets/Qwen/ProcessBench"
       },
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ],
+      "organizations": [
+        "Qwen"
+      ]
     },
     {
       "id": "prmbench",
@@ -849,7 +990,10 @@
       "url": "https://aclanthology.org/2025.acl-long.1230/",
       "title": "PRMBench: A Fine-grained and Challenging Benchmark for Process-Level Reward Models",
       "summary": "Tests process reward models on fine-grained errors in mathematical reasoning with multiple evaluation dimensions.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "aobench",
@@ -867,7 +1011,10 @@
       "url": "https://arxiv.org/abs/2606.02609",
       "title": "AObench (Building Better Activation Oracles)",
       "summary": "Evaluates activation-oracle quality and addresses confounds such as recovering surface text from activations.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
     },
     {
       "id": "prm800k",
@@ -885,7 +1032,13 @@
       "url": "https://github.com/openai/prm800k",
       "title": "PRM800K",
       "summary": "Human step-level correctness labels for model-generated math solutions, released alongside Let's Verify Step by Step.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ],
+      "organizations": [
+        "OpenAI"
+      ]
     },
     {
       "id": "wildguardmix",
@@ -903,7 +1056,13 @@
       "url": "https://huggingface.co/datasets/allenai/wildguardmix",
       "title": "WildGuardMix",
       "summary": "Training and human-annotated test data for prompt harmfulness, response harmfulness, and refusal detection.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ],
+      "organizations": [
+        "AI2"
+      ]
     },
     {
       "id": "inspect-ai",
@@ -920,7 +1079,10 @@
       "url": "https://inspect.aisi.org.uk/",
       "title": "Inspect AI",
       "summary": "Evaluation framework with task, scoring, tool-use, and trajectory inspection interfaces.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "organizations": [
+        "UK AISI"
+      ]
     },
     {
       "id": "controlarena",
@@ -938,7 +1100,13 @@
       "url": "https://control-arena.aisi.org.uk/monitors.html",
       "title": "ControlArena",
       "summary": "Extends Inspect AI with control protocols and suspicion scorers for agent trajectories.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "Agent"
+      ],
+      "organizations": [
+        "UK AISI"
+      ]
     },
     {
       "id": "phoenix",
@@ -1046,7 +1214,10 @@
       "url": "https://github.com/ApolloResearch/deception-detection",
       "title": "Apollo Deception Detection",
       "summary": "Author code for training and evaluating activation probes in the strategic deception study.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "organizations": [
+        "Apollo Research"
+      ]
     },
     {
       "id": "openai-lifecycle",
@@ -1066,7 +1237,13 @@
       "url": "https://openai.com/safety-alignment/cot-monitorability-model-lifecycle/",
       "title": "What affects chain-of-thought monitorability across the model lifecycle?",
       "summary": "Reports internal studies on trace monitorability, reasoning without CoT, and changes across post-training and inference settings.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ],
+      "organizations": [
+        "OpenAI"
+      ]
     },
     {
       "id": "openai-system-card",
@@ -1085,7 +1262,13 @@
       "url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/cybersecurity-safety-training-and-evaluation",
       "title": "GPT-6.2 System Card: Safety Training and Evaluation",
       "summary": "Documents model-specific monitorability evaluations, access conditions, controllability tests, and aggregate results.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ],
+      "organizations": [
+        "OpenAI"
+      ]
     },
     {
       "id": "anthropic-sleeper-probes",
@@ -1103,7 +1286,13 @@
       "url": "https://www.anthropic.com/research/probes-catch-sleeper-agents",
       "title": "Simple probes can catch sleeper agents",
       "summary": "Tests residual-stream probes on deliberately constructed model organisms with conditional behavior.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ],
+      "organizations": [
+        "Anthropic"
+      ]
     },
     {
       "id": "anthropic-circuit-tracing",
@@ -1121,7 +1310,13 @@
       "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
       "title": "Tracing the thoughts of a large language model",
       "summary": "Uses attribution graphs in selected Claude case studies, including reasoning that appears plausible on the surface.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ],
+      "organizations": [
+        "Anthropic"
+      ]
     },
     {
       "id": "anthropic-automated-auditing",
@@ -1138,7 +1333,10 @@
       "url": "https://alignment.anthropic.com/2025/automated-auditing/",
       "title": "Building and evaluating alignment auditing agents",
       "summary": "Evaluates whether auditing agents can combine behavioral tests, interpretability tools, and training-data search to uncover researcher-implanted concerns.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "organizations": [
+        "Anthropic"
+      ]
     },
     {
       "id": "deepmind-oversight",
@@ -1157,7 +1355,13 @@
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
       "title": "Real-time security oversight for autonomous AI agents",
       "summary": "Describes an action gate combining deterministic checks and selective LLM judgments. Both components operate on observable behavior and context.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "Agent"
+      ],
+      "organizations": [
+        "Google DeepMind"
+      ]
     },
     {
       "id": "metr-reward-hacking",
@@ -1175,7 +1379,10 @@
       "url": "https://metr.org/blog/2025-06-05-recent-reward-hacking/",
       "title": "Recent Frontier Models Are Reward Hacking",
       "summary": "Reports evidence from scored tasks and a pilot classifier with access to task instructions, reasoning traces, and completions.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "organizations": [
+        "METR"
+      ]
     },
     {
       "id": "metr-control",
@@ -1194,7 +1401,150 @@
       "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
       "summary": "Reports independent testing and discusses how repeated agent attempts affect the interpretation of control results.",
-      "checked_on": "2026-12-25"
+      "checked_on": "2026-12-25",
+      "systems": [
+        "Agent"
+      ],
+      "organizations": [
+        "METR"
+      ]
+    },
+    {
+      "id": "openai-activation-classifiers",
+      "modality": "white-box",
+      "type": "report",
+      "year": 2026,
+      "publication": "OpenAI · research report",
+      "stages": [
+        "training",
+        "evaluation",
+        "inference"
+      ],
+      "targets": [
+        "probes",
+        "moderation",
+        "lifecycle"
+      ],
+      "url": "https://openai.com/safety-alignment/training-activation-classifiers/",
+      "title": "Training activation classifiers for safety and alignment",
+      "summary": "OpenAI reports deploying token-by-token activation classifiers on internal and external traffic. The numerical results describe internal experiments, with deployment thresholds and outcomes unspecified.",
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ],
+      "organizations": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "cotwatch",
+      "modality": "hybrid",
+      "type": "benchmark",
+      "year": 2026,
+      "publication": "arXiv preprint",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "probes",
+        "measurement",
+        "faithfulness"
+      ],
+      "url": "https://arxiv.org/abs/2612.30946",
+      "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+      "summary": "Compares activation oracles, probes, and transcript monitors on seven mid-reasoning tasks with frozen thresholds and out-of-distribution splits.",
+      "checked_on": "2026-12-25",
+      "links": {
+        "Full text and tables": "https://arxiv.org/html/2612.30946"
+      },
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "catching-rationalization",
+      "modality": "hybrid",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv preprint",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "probes",
+        "faithfulness"
+      ],
+      "url": "https://arxiv.org/abs/2603.17199",
+      "title": "Catching rationalization in the act: detecting motivated reasoning before and after CoT via activation probing",
+      "summary": "Compares residual-stream probes before and after CoT generation with a full-trace monitor in multiple-choice hint experiments.",
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "neural-chameleons",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2025,
+      "publication": "arXiv preprint",
+      "stages": [
+        "training",
+        "evaluation"
+      ],
+      "targets": [
+        "probes",
+        "measurement"
+      ],
+      "url": "https://arxiv.org/abs/2512.11949",
+      "title": "Neural Chameleons: Language Models Can Learn to Hide Their Thoughts from Unseen Activation Monitors",
+      "summary": "Tests whether fine-tuning degrades detection by held-out activation monitors across several open-weight model families.",
+      "checked_on": "2026-12-25",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "goodfire-inference",
+      "modality": "white-box",
+      "type": "tool",
+      "year": null,
+      "publication": "Goodfire",
+      "stages": [
+        "inference"
+      ],
+      "targets": [
+        "probes",
+        "observability"
+      ],
+      "url": "https://github.com/goodfire-ai/goodfire-inference",
+      "title": "Goodfire Inference",
+      "summary": "Provides GPU probe scoring, probe folding, and protocol utilities for activation monitoring during serving.",
+      "checked_on": "2026-12-25",
+      "organizations": [
+        "Goodfire"
+      ]
+    },
+    {
+      "id": "vlm-modality-reliance",
+      "modality": "cot",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "faithfulness",
+        "measurement"
+      ],
+      "url": "https://arxiv.org/abs/2604.14888",
+      "title": "Reasoning Dynamics and the Limits of Monitoring Modality Reliance in Vision-Language Models",
+      "summary": "Studies whether CoT reveals reliance on misleading text cues in visual question answering across 18 VLMs.",
+      "checked_on": "2026-12-25",
+      "systems": [
+        "VLM"
+      ]
     }
   ]
 }

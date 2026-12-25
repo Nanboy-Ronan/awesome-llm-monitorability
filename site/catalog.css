@@ -1,0 +1,22 @@
+:root{font-family:system-ui,sans-serif;color:#172b37;background:#f2f6f6;scroll-padding-top:1rem}
+*{box-sizing:border-box}
+.wrap{width:min(1180px,calc(100% - 2.5rem));margin-inline:auto}
+a{color:#055c53;text-underline-offset:.22em}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #137f74;outline-offset:3px}
+header{background:#101e29;border-bottom:1px solid #345062}header a{color:#e1f7f1}
+header nav,.catalog-head,footer{display:flex;justify-content:space-between;gap:1rem;align-items:center;flex-wrap:wrap}
+header nav{min-height:3.8rem}.brand{display:flex;gap:.6rem;align-items:center;text-decoration:none;font-weight:700}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:2rem;padding:3.5rem 0 2.5rem}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(2.3rem,5vw,4.3rem);line-height:.99;letter-spacing:-.06em}
+.hero p,.evidence p{line-height:1.5;margin:1rem 0;color:#385260}.hero p.summary{font-size:.9rem}
+.figure{width:100%;height:auto;display:block;border-radius:14px}
+.evidence{border:1px solid #b9d1cc;border-left:5px solid #137f74;border-radius:10px;background:#e7f2ef;padding:1.2rem;margin-bottom:2.25rem}
+.catalog-head nav,footer{display:flex;gap:1rem}.catalog-head nav{flex-wrap:wrap}
+#filters:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.7rem;margin:1rem 0;align-items:end}
+label{display:grid;gap:.3rem;font-size:.85rem;font-weight:650}.query{grid-column:1/-1}
+input,button,select{width:100%;font:inherit;font-size:.9rem;border:1px solid #839da2;border-radius:7px;background:#fff;color:#172b37;padding:.55rem}.query input{padding:.7rem}button{cursor:pointer}
+#result-count{margin:1rem 0;color:#385260}
+.results{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,315px),1fr));gap:1rem}
+.card{background:#fff;border:1px solid #cbdadb;border-radius:10px;padding:1rem}.card h3{font-size:1.05rem;line-height:1.32;margin-bottom:.6rem}.card p{line-height:1.45}.card .meta{color:#48626b;font-size:.8rem;margin:.65rem 0 .35rem}.artifacts{font-size:.85rem}
+footer{justify-content:flex-start;border-top:1px solid #cbdadb;margin-top:2rem;padding:1.4rem 0 2rem}
+@media(max-width:740px){.hero{grid-template-columns:1fr;padding:2rem 0;gap:1.3rem}.catalog-head{justify-content:flex-start}}

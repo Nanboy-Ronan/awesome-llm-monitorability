@@ -14,3 +14,9 @@ python3 scripts/update_readme.py --check
 ```
 
 The script uses the Python standard library. CI checks that the catalog is valid and the generated README is current. Review external sources when adding or updating entries. For a larger search update, record the query families, cutoff, and coverage changes in the search log.
+
+## Catalog website
+
+Build the static site with `python3 scripts/build_site.py --output _site`. GitHub Pages builds from `main`. The HTML includes the full catalog and works without JavaScript. JavaScript adds filtering and shareable URLs. Model-type and organization filters use the optional `systems` and `organizations` catalog fields. The artifact filter uses directly linked code or data. Add these labels only when supported by a checked source.
+
+The website exports JSON, CSV, and a BibTeX source-link index. The index uses minimal records. Use the original sources for full author and venue citation metadata.

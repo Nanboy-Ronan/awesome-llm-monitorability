@@ -51,7 +51,7 @@ def validate(catalog):
     ids = set()
     urls = set()
     for entry in entries:
-        require(REQUIRED <= entry.keys() <= REQUIRED | {"links"}, f"Invalid fields: {entry}")
+        require(REQUIRED <= entry.keys() <= REQUIRED | {"links", "systems", "organizations"}, f"Invalid fields: {entry}")
         key = entry["id"]
         require(SLUG.fullmatch(key) and key not in ids, f"Invalid or duplicate ID: {key}")
         ids.add(key)
@@ -78,6 +78,16 @@ def validate(catalog):
         for field in ("title", "summary", "publication"):
             value = entry[field]
             require(isinstance(value, str) and value.strip() and "\n" not in value, f"{key}: invalid {field}")
+        for field in ("systems", "organizations"):
+            if field in entry:
+                labels = entry[field]
+                require(
+                    isinstance(labels, list) and labels and all(
+                        isinstance(label, str) and label.strip() and "|" not in label and "\n" not in label
+                        for label in labels
+                    ) and len(set(labels)) == len(labels),
+                    f"{key}: invalid {field}",
+                )
         url = entry["url"]
         require(valid_url(url), f"{key}: invalid primary URL")
         canonical = url.rstrip("/")
