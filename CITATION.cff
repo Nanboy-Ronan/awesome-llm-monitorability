@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you cite this catalog, identify the snapshot date or commit you used. Cite the primary sources for individual research findings."
+title: "Awesome LLM Monitorability"
+type: dataset
+authors:
+  - given-names: Ruinan
+    family-names: Jin
+url: "https://github.com/Nanboy-Ronan/awesome-llm-monitorability"
+repository-artifact: "https://github.com/Nanboy-Ronan/awesome-llm-monitorability/blob/main/data/catalog.json"
+abstract: "A curated catalog of research papers, benchmarks, datasets, tools, and reports on behavioral, chain-of-thought, white-box, and hybrid monitoring of large language models and AI agents across training, evaluation, and inference."
+keywords:
+  - LLM monitorability
+  - chain-of-thought monitoring
+  - behavioral monitoring
+  - white-box monitoring
+  - activation probes
+  - AI control
+  - scalable oversight
+  - LLM evaluation

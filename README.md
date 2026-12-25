@@ -1,6 +1,6 @@
 # Awesome LLM Monitorability [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated research list of papers, benchmarks, datasets, tools, and reports on monitoring large language models (LLMs), reasoning models, and AI agents across training, evaluation, and inference.
+> A curated list of LLM monitorability papers, benchmarks, datasets, tools, and research reports. It covers behavioral monitoring, chain-of-thought monitoring, white-box probes, and hybrid methods for large language models and AI agents across training, evaluation, and inference.
 
 **What is LLM monitorability?** LLM monitorability is how reliably a specified monitor can detect a particular property of a model or agent, given access to specific signals under defined conditions. Those signals can include outputs, tool calls, chain-of-thought (CoT) traces, and internal activations. Example targets include reward hacking, deception, incorrect reasoning steps, and policy violations. Monitorability depends on what the monitor can see, how it is evaluated, and when it needs to make a decision. [Monitoring Monitorability](https://proceedings.mlr.press/v306/guan26h.html)
 
@@ -53,6 +53,8 @@ The four modalities describe **what evidence the monitor uses**. Lifecycle stage
 | **Training** | Does process supervision, reward design, or post-training change the behavior, the evidence available to the monitor, or both? | [Reward Model Overoptimization](#reward-overoptimization), [PRM800K](#prm800k), [Reward Misspecification](#reward-misspecification), [OpenAI lifecycle report](#openai-lifecycle) |
 | **Evaluation** | Which signals improve detection on the same tasks? What establishes ground truth, and how well does the result transfer? | [Monitorability Evals](#monitorability-evals), [MonitorBench](#monitorbench), [SHADE-Arena](#shade-arena), [Black-to-White Performance Boosts](#black-to-white) |
 | **Inference** | Can the system flag risk before action, at an acceptable false-positive rate and within latency and audit budgets? | [Dynamic Safety Monitoring](#dynamic-safety-monitoring), [GAVEL](#gavel), [ControlArena](#controlarena), [Google DeepMind’s action gate](#deepmind-oversight) |
+
+**How can you evaluate a monitor without access to chain of thought?** Start with a behavioral baseline using the responses and tool calls available at the decision point. For an agent, measure detection on held-out trajectories at a stated false-positive rate or audit budget. [AI Control](#ai-control) · [SHADE-Arena](#shade-arena)
 
 ### Scope and evidence
 
@@ -160,4 +162,4 @@ The catalog contains **64 resources** (37 papers, 9 benchmarks, 2 datasets, 8 to
 
 See the [contribution guide](CONTRIBUTING.md) for source checks, taxonomy rules, and how to regenerate the README. To search alongside this collection, see [Awesome Medical AI Papers](https://github.com/Nanboy-Ronan/awesome-medical-ai-papers) and [Awesome Medical Imaging Agents](https://github.com/Nanboy-Ronan/awesome-medical-imaging-agents).
 
-To cite the collection, use *Awesome LLM Monitorability*, the repository URL, and the catalog date or commit you used. Cite the linked primary sources when referencing individual findings.
+To cite the collection, use the [citation metadata](CITATION.cff) and include the catalog date or commit you used. Cite the linked primary sources for individual research findings.
