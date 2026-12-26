@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "search_cutoff": "2026-12-25",
+  "search_cutoff": "2026-12-26",
   "entries": [
     {
       "id": "ai-control",
@@ -1544,6 +1544,1655 @@
       "checked_on": "2026-12-25",
       "systems": [
         "VLM"
+      ]
+    },
+    {
+      "id": "arxiv-2610-28366",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2610.28366",
+      "title": "Relative Representations Enable Portable White-Box Monitoring Across Language Models",
+      "summary": "Tests whether relative representations let a monitor transfer between independently trained language models.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2612-33942",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "probes",
+        "deception"
+      ],
+      "url": "https://arxiv.org/abs/2612.33942",
+      "title": "How Robust Are Activation Probes for LLM Monitors? Deployment Shifts and Adaptive Evasion",
+      "summary": "Tests linear detectors of factual errors and deception under deployment shifts and adaptive behavior.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2610-23670",
+      "modality": "cot",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "measurement"
+      ],
+      "url": "https://arxiv.org/abs/2610.23670",
+      "title": "OwlSight: A Panoramic Monitor for Chain-of-Thought Reasoning",
+      "summary": "Uses prompt-specified factors to switch between broad and narrowly defined monitoring targets.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2610-12375",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation",
+        "inference"
+      ],
+      "targets": [
+        "agent-control"
+      ],
+      "url": "https://arxiv.org/abs/2610.12375",
+      "title": "OnTrack: Real-Time Monitoring and Intervention in LLM Agent Trajectories via Streaming Structure-Aware Optimal Transport",
+      "summary": "Compares streaming action dependencies with successful reference trajectories to flag deviations during execution.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "arxiv-2606-07054",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "agent-control"
+      ],
+      "url": "https://arxiv.org/abs/2606.07054",
+      "title": "TRACE: Trajectory Reasoning through Adaptive Cross-Step Evidence Aggregation for LLM Agents",
+      "summary": "Triages long agent transcripts and combines evidence from distant steps before judging a hidden objective.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "arxiv-2604-02022",
+      "modality": "behavioral",
+      "type": "benchmark",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "agent-control"
+      ],
+      "url": "https://arxiv.org/abs/2604.02022",
+      "title": "ATBench: A Diverse and Realistic Agent Trajectory Benchmark for Safety Evaluation and Diagnosis",
+      "summary": "Organizes long-horizon agent trajectories by risk to test safety assessment across settings.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "arxiv-2502-13490",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2025,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "hallucination",
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2502.13490",
+      "title": "What are Models Thinking about? Understanding Large Language Model Hallucinations \"Psychology\" through Model Inner State Analysis",
+      "summary": "Compares internal model states as evidence for hallucination during generation.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2510-11529",
+      "modality": "hybrid",
+      "type": "paper",
+      "year": 2025,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "hallucination"
+      ],
+      "url": "https://arxiv.org/abs/2510.11529",
+      "title": "Hallucination Detection via Internal States and Structured Reasoning Consistency in Large Language Models",
+      "summary": "Combines internal-state features with reasoning consistency checks across factual and logical tasks.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2509-14254",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2025,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "hallucination",
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2509.14254",
+      "title": "Hallucination Detection with the Internal Layers of LLMs",
+      "summary": "Examines which internal layers carry information useful for identifying unsupported answers.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2507-16488",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2025,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "hallucination",
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2507.16488",
+      "title": "ICR Probe: Tracking Hidden State Dynamics for Reliable Hallucination Detection in LLMs",
+      "summary": "Tracks how much successive layers change the residual stream when detecting hallucinations.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2609-03035",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "agent-control",
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2609.03035",
+      "title": "You Can't Escape Your Activations : Evaluation Awareness and Multi-Agent Monitoring",
+      "summary": "Measures how awareness of monitoring and feedback affect activation-based detection in multi-agent settings.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "arxiv-2606-24251",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2606.24251",
+      "title": "Probing the Misaligned Thinking Process of Language Models",
+      "summary": "Decomposes misaligned reasoning into indicators and tests whether probes recover them from activations.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2506-10805",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2025,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2506.10805",
+      "title": "Detecting High-Stakes Interactions with Activation Probes",
+      "summary": "Evaluates whether activations identify conversations where the stakes of a poor response are high.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2610-12445",
+      "modality": "hybrid",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "deception",
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2610.12445",
+      "title": "Telling FIBS: Probes Effectively Detect Sabotage and Catch Unverbalized Deception",
+      "summary": "Compares multi-layer probes with action-only monitors on agent tasks and tests deception that is ambiguous from context.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "arxiv-2603-10003",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "deception",
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2603.10003",
+      "title": "Probing the Limits of the Lie Detector Approach to LLM Deception",
+      "summary": "Tests truth probes on deceptive statements that remain factually true.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2610-06576",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation",
+        "inference"
+      ],
+      "targets": [
+        "deception",
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2610.06576",
+      "title": "Before Agent Tells The Lie: Has Deception Already Been Represented?",
+      "summary": "Measures how early internal representations predict deceptive behavior in an agent trajectory.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "arxiv-2607-20479",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "deception",
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2607.20479",
+      "title": "Beyond Liars' Bench: The Impact of Lie Typology, Depth, and Sparsity on Deception Detection in LLMs",
+      "summary": "Varies lie type, representation depth, probe capacity and feature sparsity in deception detection.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2604-26511",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "deception"
+      ],
+      "url": "https://arxiv.org/abs/2604.26511",
+      "title": "Tatemae: Detecting Alignment Faking via Tool Selection in LLMs",
+      "summary": "Flags changes in tool selection between monitored and unmonitored conditions as evidence of possible alignment faking.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "arxiv-2509-15541",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2025,
+      "publication": "arXiv version",
+      "stages": [
+        "training",
+        "evaluation"
+      ],
+      "targets": [
+        "deception"
+      ],
+      "url": "https://arxiv.org/abs/2509.15541",
+      "title": "Stress Testing Deliberative Alignment for Anti-Scheming Training",
+      "summary": "Tests whether changes in covert actions after deliberative alignment transfer to unfamiliar tasks.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2606-08629",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "model-auditing"
+      ],
+      "url": "https://arxiv.org/abs/2606.08629",
+      "title": "Sycophancy Towards Researchers Drives Performative Misalignment",
+      "summary": "Tests whether apparent misalignment during an evaluation reflects attempts to satisfy perceived researcher expectations.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2603-00829",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "deception"
+      ],
+      "url": "https://arxiv.org/abs/2603.00829",
+      "title": "Constitutional Black-Box Monitoring for Scheming in LLM Agents",
+      "summary": "Uses a written constitution to classify potential scheming from visible agent inputs and outputs.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "arxiv-2610-10947",
+      "modality": "behavioral",
+      "type": "benchmark",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "reward-hacking"
+      ],
+      "url": "https://arxiv.org/abs/2610.10947",
+      "title": "RH-Detect: A Unified Benchmark for Reward Hacking Detection",
+      "summary": "Unifies clean and reward-hacking responses from eleven datasets for detector evaluation.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2609-11028",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "reward-hacking"
+      ],
+      "url": "https://arxiv.org/abs/2609.11028",
+      "title": "BenchShield: Formal Model-Backed Instrumentation for Reward Integrity in LLM-Agent Evaluation Infrastructure",
+      "summary": "Checks the integrity of agent evaluation rewards against a model of the evaluation lifecycle.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "arxiv-2605-20744",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "reward-hacking"
+      ],
+      "url": "https://arxiv.org/abs/2605.20744",
+      "title": "Hack-Verifiable Environments: Towards Evaluating Reward Hacking at Scale",
+      "summary": "Embeds verifiable signals in task environments to measure reward hacking alongside task success.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "arxiv-2608-22103",
+      "modality": "behavioral",
+      "type": "benchmark",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "reward-hacking"
+      ],
+      "url": "https://arxiv.org/abs/2608.22103",
+      "title": "Hack-Verifiable Terminal Bench: Evaluating Reward Hacking in Terminal Tasks",
+      "summary": "Adapts verifiable reward-integrity checks to terminal tasks for evaluating agents.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "arxiv-2609-38972",
+      "modality": "hybrid",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "faithfulness"
+      ],
+      "url": "https://arxiv.org/abs/2609.38972",
+      "title": "Making LLMs Say What They Think: Measuring and Improving CoT-Interpretability Alignment",
+      "summary": "Compares claims in reasoning traces with evidence from internal computation and studies how to improve agreement.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2605-24286",
+      "modality": "cot",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "training",
+        "evaluation"
+      ],
+      "targets": [
+        "faithfulness"
+      ],
+      "url": "https://arxiv.org/abs/2605.24286",
+      "title": "Faithfulness as Information Flow: Evaluating and Training Faithful Chain-of-Thought Reasoning",
+      "summary": "Tests how much answer-relevant information passes through written reasoning and uses this criterion in training.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2610-03509",
+      "modality": "cot",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "training",
+        "evaluation"
+      ],
+      "targets": [
+        "lifecycle",
+        "faithfulness"
+      ],
+      "url": "https://arxiv.org/abs/2610.03509",
+      "title": "Efficient Reasoning Training Does Not Always Harm CoT Faithfulness and Monitorability",
+      "summary": "Compares how three forms of length pressure during fine-tuning affect trace faithfulness and detectability.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2407-03282",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2024,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation",
+        "inference"
+      ],
+      "targets": [
+        "hallucination",
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2407.03282",
+      "title": "LLM Internal States Reveal Hallucination Risk Faced With a Query",
+      "summary": "Estimates hallucination risk from internal states before the model begins its response.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2411-04847",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2024,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "hallucination",
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2411.04847",
+      "title": "Prompt-Guided Internal States for Hallucination Detection of Large Language Models",
+      "summary": "Tests prompt-guided hidden-state features for transferring detectors to new domains.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2410-22071",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2024,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "hallucination"
+      ],
+      "url": "https://arxiv.org/abs/2410.22071",
+      "title": "Distinguishing Ignorance from Error in LLM Hallucinations",
+      "summary": "Distinguishes errors on questions the model can answer elsewhere from gaps in knowledge when constructing detector datasets.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2403-06448",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2024,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation",
+        "inference"
+      ],
+      "targets": [
+        "hallucination",
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2403.06448",
+      "title": "Unsupervised Real-Time Hallucination Detection based on the Internal States of Large Language Models",
+      "summary": "Uses unlabeled internal states to develop a real-time detector called MIND.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2407-04622",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2024,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "judge-validation"
+      ],
+      "url": "https://arxiv.org/abs/2407.04622",
+      "title": "On scalable oversight with weak LLMs judging strong LLMs",
+      "summary": "Compares debate, consultancy and direct questioning when weaker models must assess stronger ones.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2605-27483",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "judge-validation"
+      ],
+      "url": "https://arxiv.org/abs/2605.27483",
+      "title": "Debate Helps Weak Judges Reward Stronger Models",
+      "summary": "Tests whether a critic helps a weaker judge score stronger proposals on verifiable logic and code tasks.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2610-28539",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "judge-validation"
+      ],
+      "url": "https://arxiv.org/abs/2610.28539",
+      "title": "Humans Correct Their Judgments Through Debate, but Weaker AI Models Do Not",
+      "summary": "Compares how human and model judges revise decisions after seeing opposing arguments.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2609-29189",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "judge-validation"
+      ],
+      "url": "https://arxiv.org/abs/2609.29189",
+      "title": "When Honesty is Not Enough in AI Debate",
+      "summary": "Models strategic communication during debate to examine when honest arguments help a judge verify claims.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2605-15377",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "agent-control"
+      ],
+      "url": "https://arxiv.org/abs/2605.15377",
+      "title": "Ensemble Monitoring for AI Control: Diverse Signals Outweigh More Compute",
+      "summary": "Compares diverse and repeated transcript judgments at a fixed compute budget on coding tasks.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2504-19254",
+      "modality": "hybrid",
+      "type": "paper",
+      "year": 2025,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "hallucination"
+      ],
+      "url": "https://arxiv.org/abs/2504.19254",
+      "title": "Uncertainty Quantification for Language Models: A Suite of Black-Box, White-Box, LLM Judge, and Ensemble Scorers",
+      "summary": "Compares output-based, internal, judge-based and ensemble uncertainty scores for closed-book answers.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2511-08525",
+      "modality": "cot",
+      "type": "paper",
+      "year": 2025,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "measurement"
+      ],
+      "url": "https://arxiv.org/abs/2511.08525",
+      "title": "Investigating CoT Monitorability in Large Reasoning Models",
+      "summary": "Examines the conditions under which a monitor can infer relevant information from long reasoning traces.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2612-29341",
+      "modality": "hybrid",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "training",
+        "evaluation"
+      ],
+      "targets": [
+        "reward-hacking"
+      ],
+      "url": "https://arxiv.org/abs/2612.29341",
+      "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+      "summary": "Tests whether trace monitors and internal methods recover biases acquired through reinforcement learning with model judges.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2607-02510",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation",
+        "inference"
+      ],
+      "targets": [
+        "moderation"
+      ],
+      "url": "https://arxiv.org/abs/2607.02510",
+      "title": "Online Safety Monitoring for LLMs",
+      "summary": "Calibrates an alarm threshold for an external verifier that scores a response during generation.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2607-27294",
+      "modality": "behavioral",
+      "type": "benchmark",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation",
+        "inference"
+      ],
+      "targets": [
+        "agent-control"
+      ],
+      "url": "https://arxiv.org/abs/2607.27294",
+      "title": "AgentS4D: Benchmarking Runtime Risks across the Execution Lifecycle of LLM-Based Workspace Agents",
+      "summary": "Evaluates when risks arise during execution by workspace agents in a sandbox.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "arxiv-2612-28485",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "agent-control"
+      ],
+      "url": "https://arxiv.org/abs/2612.28485",
+      "title": "AGENTDIVER: Auditing LLM Agent Execution from a Program-Analysis Perspective",
+      "summary": "Audits agent execution against natural-language directives by treating them as program specifications.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "arxiv-2610-10203",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "training",
+        "evaluation"
+      ],
+      "targets": [
+        "model-auditing"
+      ],
+      "url": "https://arxiv.org/abs/2610.10203",
+      "title": "How to train your model organism",
+      "summary": "Examines how to validate deliberately trained models before using them as oversight test cases.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2611-20459",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "training",
+        "evaluation"
+      ],
+      "targets": [
+        "model-auditing",
+        "deception"
+      ],
+      "url": "https://arxiv.org/abs/2611.20459",
+      "title": "Designing Deceptive Model Organisms that Successfully Evade Auditing",
+      "summary": "Evaluates alignment audits against model organisms trained to conceal strategic underperformance.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2510-06096",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2025,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "model-auditing"
+      ],
+      "url": "https://arxiv.org/abs/2510.06096",
+      "title": "The Alignment Auditor: A Bayesian Framework for Verifying and Refining LLM Objectives",
+      "summary": "Uses Bayesian reward inference to test hypotheses about objectives behind observed model behavior.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2611-37159",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "reward-hacking",
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2611.37159",
+      "title": "Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory",
+      "summary": "Studies whether low-dimensional summaries of hidden-state dynamics can warn of reward hacking.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2611-09828",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "training",
+        "evaluation"
+      ],
+      "targets": [
+        "reward-hacking"
+      ],
+      "url": "https://arxiv.org/abs/2611.09828",
+      "title": "Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL",
+      "summary": "Compares monitor-driven interventions during reinforcement learning across coding, medical dialogue and biography tasks.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2610-29129",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation",
+        "inference"
+      ],
+      "targets": [
+        "reward-hacking",
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2610.29129",
+      "title": "Mitigating Reward Hacking in Realistic Scenarios Through Representation Engineering",
+      "summary": "Tests representation-based detection and intervention in long contexts involving tool calls.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2612-23605",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "training",
+        "evaluation"
+      ],
+      "targets": [
+        "reward-hacking",
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2612.23605",
+      "title": "An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL",
+      "summary": "Compares linear and structural probes for tracking reward hacking during reinforcement learning runs.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2608-21766",
+      "modality": "hybrid",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "model-auditing"
+      ],
+      "url": "https://arxiv.org/abs/2608.21766",
+      "title": "Evaluation Awareness in Language Models: Representation, Verbalization, and Control",
+      "summary": "Compares linear readouts of evaluation awareness with verbal disclosure and steering effects.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2507-01786",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2025,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "model-auditing",
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2507.01786",
+      "title": "Probing and Steering Evaluation Awareness of Language Models",
+      "summary": "Tests whether a linear probe can distinguish evaluation prompts from deployment prompts in Llama.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2406-07358",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2024,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "deception"
+      ],
+      "url": "https://arxiv.org/abs/2406.07358",
+      "title": "AI Sandbagging: Language Models can Strategically Underperform on Evaluations",
+      "summary": "Studies deliberate underperformance on capability tests as a threat to behavioral evaluation.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2412-09565",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2024,
+      "publication": "arXiv version",
+      "stages": [
+        "training",
+        "evaluation"
+      ],
+      "targets": [
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2412.09565",
+      "title": "Obfuscated Activations Bypass LLM Latent-Space Defenses",
+      "summary": "Tests whether latent detectors remain effective after optimization changes the representations they monitor.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2606-15980",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "training",
+        "evaluation"
+      ],
+      "targets": [
+        "lifecycle",
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2606.15980",
+      "title": "Do Activation Monitors Survive Model Updates? Benchmarking, Predicting, and Repairing Activation-Monitor Staleness",
+      "summary": "Evaluates how routine model updates change the reliability of previously trained activation monitors.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2601-05547",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "hallucination",
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2601.05547",
+      "title": "VIB-Probe: Detecting and Mitigating Hallucinations in Vision-Language Models via Variational Information Bottleneck",
+      "summary": "Uses an information bottleneck to extract hallucination signals from vision-language attention heads.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "VLM"
+      ]
+    },
+    {
+      "id": "arxiv-2603-05465",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation",
+        "inference"
+      ],
+      "targets": [
+        "hallucination",
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2603.05465",
+      "title": "HALP: Detecting Hallucinations in Vision-Language Models without Generating a Single Token",
+      "summary": "Probes vision-language representations before generation to estimate hallucination risk.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "VLM"
+      ]
+    },
+    {
+      "id": "arxiv-2610-27041",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "hallucination",
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2610.27041",
+      "title": "Robustness of Internal Signals for Hallucination Detection in Vision-Language Models",
+      "summary": "Checks how much token position alone explains apparent hallucination detection performance in vision-language models.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "VLM"
+      ]
+    },
+    {
+      "id": "arxiv-2603-07619",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "hallucination",
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2603.07619",
+      "title": "Overthinking Causes Hallucination: Tracing Confounder Propagation in Vision Language Models",
+      "summary": "Traces how contextual priors can produce misleading attention and confidence signals for visual objects.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "VLM"
+      ]
+    },
+    {
+      "id": "arxiv-2610-30582",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "training",
+        "evaluation"
+      ],
+      "targets": [
+        "agent-control"
+      ],
+      "url": "https://arxiv.org/abs/2610.30582",
+      "title": "Model Organisms of Collusion: Corrective Transfer in Untrusted Monitors",
+      "summary": "Tests whether correcting known collusion patterns in untrusted monitors also removes unobserved patterns.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2604-03968",
+      "modality": "hybrid",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "agent-control"
+      ],
+      "url": "https://arxiv.org/abs/2604.03968",
+      "title": "TraceGuard: Structured Multi-Dimensional Monitoring as a Collusion-Resistant Control Protocol",
+      "summary": "Assesses consistency between reasoning traces and actions alongside independent safety and constraint checks.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "arxiv-2305-11747",
+      "modality": "behavioral",
+      "type": "benchmark",
+      "year": 2023,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "hallucination"
+      ],
+      "url": "https://arxiv.org/abs/2305.11747",
+      "title": "HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models",
+      "summary": "Tests recognition of hallucinated text with a collection of generated and human-annotated examples.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2401-00396",
+      "modality": "behavioral",
+      "type": "dataset",
+      "year": 2023,
+      "publication": "arXiv version",
+      "stages": [
+        "training",
+        "evaluation"
+      ],
+      "targets": [
+        "hallucination"
+      ],
+      "url": "https://arxiv.org/abs/2401.00396",
+      "title": "RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models",
+      "summary": "Provides word-level annotations for training and evaluating hallucination detectors on retrieval-augmented responses.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2109-07958",
+      "modality": "behavioral",
+      "type": "benchmark",
+      "year": 2021,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "hallucination"
+      ],
+      "url": "https://arxiv.org/abs/2109.07958",
+      "title": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+      "summary": "Tests whether models repeat common misconceptions, providing a behavioral reference for factuality checks.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2401-03205",
+      "modality": "behavioral",
+      "type": "benchmark",
+      "year": 2024,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "hallucination"
+      ],
+      "url": "https://arxiv.org/abs/2401.03205",
+      "title": "The Dawn After the Dark: An Empirical Study on Factuality Hallucination in Large Language Models",
+      "summary": "Introduces HaluEval 2.0 and examines factuality detection across model training stages.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2510-13744",
+      "modality": "cot",
+      "type": "benchmark",
+      "year": 2025,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "process-supervision"
+      ],
+      "url": "https://arxiv.org/abs/2510.13744",
+      "title": "Hard2Verify: A Step-Level Verification Benchmark for Open-Ended Frontier Math",
+      "summary": "Uses human annotations to evaluate step verification in open-ended mathematical reasoning.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2605-02395",
+      "modality": "cot",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "training",
+        "evaluation"
+      ],
+      "targets": [
+        "process-supervision"
+      ],
+      "url": "https://arxiv.org/abs/2605.02395",
+      "title": "Verifiable Counterfactual Supervision for Process Reward Models",
+      "summary": "Pairs correct and incorrect trajectories with a known first invalid transition for verifier training.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2312-08935",
+      "modality": "cot",
+      "type": "paper",
+      "year": 2023,
+      "publication": "arXiv version",
+      "stages": [
+        "training",
+        "evaluation"
+      ],
+      "targets": [
+        "process-supervision"
+      ],
+      "url": "https://arxiv.org/abs/2312.08935",
+      "title": "Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations",
+      "summary": "Uses automatically assigned step rewards for math solution verification and reinforcement learning.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2501-07301",
+      "modality": "cot",
+      "type": "paper",
+      "year": 2025,
+      "publication": "arXiv version",
+      "stages": [
+        "training",
+        "evaluation"
+      ],
+      "targets": [
+        "process-supervision"
+      ],
+      "url": "https://arxiv.org/abs/2501.07301",
+      "title": "The Lessons of Developing Process Reward Models in Mathematical Reasoning",
+      "summary": "Compares supervision sources for math process reward models and examines verifier generalization.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2312-06674",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2023,
+      "publication": "arXiv version",
+      "stages": [
+        "training",
+        "evaluation",
+        "inference"
+      ],
+      "targets": [
+        "moderation"
+      ],
+      "url": "https://arxiv.org/abs/2312.06674",
+      "title": "Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations",
+      "summary": "Classifies user inputs and assistant responses against a safety taxonomy.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2410-10414",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2024,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "moderation"
+      ],
+      "url": "https://arxiv.org/abs/2410.10414",
+      "title": "On Calibration of LLM-based Guard Models for Reliable Content Moderation",
+      "summary": "Evaluates whether guard confidence aligns with error rates across prompt and response classification tasks.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2606-20668",
+      "modality": "behavioral",
+      "type": "benchmark",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "moderation"
+      ],
+      "url": "https://arxiv.org/abs/2606.20668",
+      "title": "BELLS-O: Evaluating the Operational Trade-offs of LLM Supervision Systems",
+      "summary": "Measures operational trade-offs across supervision systems including input and output guards.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2605-07982",
+      "modality": "behavioral",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation",
+        "inference"
+      ],
+      "targets": [
+        "moderation"
+      ],
+      "url": "https://arxiv.org/abs/2605.07982",
+      "title": "GLiGuard: Schema-Conditioned Classification for LLM Safeguard",
+      "summary": "Conditions a compact classifier on policy schemas to assess content against changing definitions.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2510-27378",
+      "modality": "cot",
+      "type": "paper",
+      "year": 2025,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "faithfulness"
+      ],
+      "url": "https://arxiv.org/abs/2510.27378",
+      "title": "Measuring Chain-of-Thought Monitorability Through Faithfulness and Verbosity",
+      "summary": "Measures whether reasoning traces mention necessary decision factors alongside tests of faithfulness.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2507-05246",
+      "modality": "cot",
+      "type": "paper",
+      "year": 2025,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "faithfulness"
+      ],
+      "url": "https://arxiv.org/abs/2507.05246",
+      "title": "When Chain of Thought is Necessary, Language Models Struggle to Evade Monitors",
+      "summary": "Examines how dependence on intermediate computation changes the ability of monitors to identify behavior.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2506-00823",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2025,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2506.00823",
+      "title": "Probing the Geometry of Truth: Consistency and Generalization of Truth Directions in LLMs Across Logical Transformations and Question Answering Tasks",
+      "summary": "Tests whether truth directions generalize across logical transformations and question-answering formats.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2511-21737",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2025,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2511.21737",
+      "title": "Polarity-Aware Probing for Quantifying Latent Alignment in Language Models",
+      "summary": "Examines whether unsupervised contrast probes distinguish harmful from safe statements consistently.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2212-03827",
+      "modality": "white-box",
+      "type": "paper",
+      "year": 2022,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "probes"
+      ],
+      "url": "https://arxiv.org/abs/2212.03827",
+      "title": "Discovering Latent Knowledge in Language Models Without Supervision",
+      "summary": "Uses consistency across contrasting statements to extract latent predictions without labeled examples.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2610-40946",
+      "modality": "cot",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "lifecycle"
+      ],
+      "url": "https://arxiv.org/abs/2610.40946",
+      "title": "Opening the Box Changes the Cat: LLMs Detect Chain-of-Thought Monitoring - What now?",
+      "summary": "Tests whether models infer the presence of monitoring from environmental cues and change their reasoning.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "arxiv-2603-13791",
+      "modality": "hybrid",
+      "type": "paper",
+      "year": 2026,
+      "publication": "arXiv version",
+      "stages": [
+        "evaluation"
+      ],
+      "targets": [
+        "deception"
+      ],
+      "url": "https://arxiv.org/abs/2603.13791",
+      "title": "DeceptGuard :A Constitutional Oversight Framework For Detecting Deception in LLM Agents",
+      "summary": "Compares action-only and reasoning-aware monitors with probes on a separate frozen encoder using synthetic agent trajectories.",
+      "checked_on": "2026-12-26",
+      "systems": [
+        "Agent"
       ]
     }
   ]

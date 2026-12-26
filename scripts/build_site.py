@@ -74,7 +74,7 @@ def link(title, url):
 
 def render_card(entry, row):
     attributes = " ".join(f'data-{name}="{escape("|".join(values))}"' for name, values in row.items())
-    parts = [label("kind", entry["type"]), label("access", entry["modality"])]
+    parts = [label("kind", entry["type"])]
     if entry["year"]:
         parts.append(str(entry["year"]))
     parts.extend([entry["publication"], ", ".join(row["stage"])])
@@ -82,8 +82,9 @@ def render_card(entry, row):
     extras = f'<p class="artifacts">{supporting}</p>' if supporting else ""
     return (
         f'<article class="card" id="{escape(entry["id"])}" {attributes}>'
-        f'<h3>{link(entry["title"], entry["url"])}</h3><p>{escape(entry["summary"])}</p>'
-        f'<p class="meta">{escape(" · ".join(parts))}</p>{extras}</article>'
+        f'<div class="channel">{escape(label("access", entry["modality"]))}</div>'
+        f'<div class="record"><h3>{link(entry["title"], entry["url"])}</h3><p>{escape(entry["summary"])}</p>'
+        f'<p class="meta">{escape(" · ".join(parts))}</p>{extras}</div></article>'
     )
 
 

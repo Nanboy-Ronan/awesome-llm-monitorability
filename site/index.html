@@ -23,24 +23,24 @@
   <nav aria-label="Primary" class="wrap"><a class="brand" href="./"><img src="icon.svg" width="28" height="28" alt=""> LLM Monitorability</a><a href="$repository">GitHub ↗</a></nav>
 </header>
 <main class="wrap">
-  <div class="hero">
+  <section class="hero">
+    <h1><img src="social-preview.png" width="1280" height="640" alt="Awesome LLM Monitorability"></h1>
     <div>
-      <h1>Awesome LLM Monitorability</h1>
-      <p>Research on detecting what language models and agents do, from observable actions and written reasoning to internal activations.</p>
-      <p class="summary"><strong>$count resources</strong> · Search snapshot <time datetime="$cutoff">$cutoff</time></p>
-      <a href="#catalog">Browse resources ↓</a>
+      <p class="snapshot">$count resources · <time datetime="$cutoff">$cutoff</time></p>
+      <h2>What can we detect while a model reasons?</h2>
+      <p>Explore how researchers use agent actions, reasoning traces and internal activations to detect errors, deception and reward hacking.</p>
+      <a href="$repository/blob/main/docs/comparison.md">Compare CoTWatch results ↗</a>
     </div>
-    <img class="figure" src="monitorability-taxonomy.svg" width="1280" height="640" alt="Behavioral, chain-of-thought, and white-box signals inform a monitor. Hybrid approaches combine or compare signals. Interventions act on monitor results.">
-  </div>
-  <section class="evidence" aria-labelledby="compare">
-    <h2 id="compare">Compare monitoring methods</h2>
-    <p>CoTWatch compares transcript monitors and activation-based methods on the same Qwen3-8B tasks. The evidence review records each reader’s access, distribution shift, and frozen-threshold results.</p>
-    <a href="$repository/blob/main/docs/comparison.md">Read the CoTWatch comparison ↗</a>
   </section>
+  <details id="taxonomy">
+    <summary>Monitoring taxonomy <span>Four evidence channels across three stages</span></summary>
+    <a href="monitorability-taxonomy.svg"><img src="monitorability-taxonomy.svg" width="1160" height="610" alt="Examples of behavioral, CoT, white-box and hybrid monitoring in training, evaluation and inference. Open full-size figure."></a>
+    <a href="$repository/blob/main/docs/taxonomy.md">Read the classification guide ↗</a>
+  </details>
   <section id="catalog" aria-labelledby="catalog-title">
-    <div class="catalog-head"><h2 id="catalog-title">Research catalog</h2><nav aria-label="Downloads"><a href="catalog.json" download>JSON</a><a href="catalog.csv" download>CSV</a><a href="catalog.bib" download>BibTeX</a></nav></div>
+    <div class="catalog-head"><h2 id="catalog-title">Research catalog</h2><nav aria-label="Downloads"><a href="catalog.json" download>JSON</a><a href="catalog.csv" download>CSV</a><a href="catalog.bib" download title="Source-link index with titles, years and URLs">BibTeX</a></nav></div>
     <form id="filters" role="search" hidden>
-      <label class="query">Search <input type="search" name="q" placeholder="e.g. activation probes or reward hacking"></label>
+      <label class="query">Search resources <input type="search" name="q" placeholder="e.g. activation probes or reward hacking"></label>
       $filters
       <button type="reset">Clear filters</button>
     </form>

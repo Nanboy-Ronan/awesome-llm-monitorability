@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
 <title>LLM Monitorability</title>
-<rect width="48" height="48" rx="9" fill="#101e29"/>
-<path d="M8 11h7l11 13m-18 0h18m-18 13h7l11-13" fill="none" stroke="#88e6ce" stroke-width="2.5"/>
-<circle cx="29" cy="24" r="4.5" fill="#adcbff"/>
-<path d="M34 24h7" stroke="#e8b7f8" stroke-width="2.5"/>
+<path d="M2 24Q24-6 46 24Q24 54 2 24Z" fill="#fff8ea" stroke="#193ac0" stroke-width="3"/>
+<circle cx="24" cy="24" r="12" fill="#ff5319"/>
+<circle cx="24" cy="24" r="5"/>
 </svg>

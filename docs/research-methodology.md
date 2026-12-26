@@ -36,3 +36,7 @@ These searches surfaced sources from archival ML and NLP venues, arXiv, and firs
 ## Coverage limits
 
 Search results depend on indexing and terminology. This snapshot lacks an exhaustive database export, independent dual screening, and private model logs. Public work is heavier on offline evaluation and textual reasoning than on longitudinal production monitoring, training-time white-box monitoring, and matched comparisons of hybrid methods at deployment thresholds. Reported detection rates across papers are sensitive to target prevalence, access, label definitions, and the operating threshold. The collection avoids a single cross-study ranking.
+
+## December 26, 2026 update
+
+This targeted arXiv search screened 83 additional abstracts and selected 80 records. Search terms included *activation monitor staleness*, *portable white-box monitoring*, *deception probes*, *evaluation awareness*, *reward hacking during RL*, *transcript versus activation monitoring*, *multimodal hallucination detection*, *agent trajectory monitoring*, and *process verification*. The screen excluded a steering benchmark, a general hallucination survey, and a broad governance framework to prioritize detection experiments. Each added entry links to its arXiv record and uses the submission year. Selection reflects abstract-level review. Model-type tags describe the study setting. Organization and linked-artifact filters cover only records with explicit metadata.

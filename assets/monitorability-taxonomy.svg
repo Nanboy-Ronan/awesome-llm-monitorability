@@ -1,45 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
-  <title id="title">LLM Monitorability</title>
-  <desc id="desc">Behavioral signals, reasoning traces, and internal activations provide complementary evidence. Hybrid monitors combine channels. The monitor's decision is evaluated separately from an intervention across training, evaluation, and inference.</desc>
-  <rect x="0" y="0" width="1280" height="640" fill="#101e29"/>
-  <g font-family="DejaVu Sans, sans-serif">
-    <text x="64" y="103" fill="#f1faf7" font-size="64" font-weight="700">LLM Monitorability</text>
-    <text x="68" y="148" fill="#c1d2db" font-size="25">What can a monitor detect from the evidence it can access?</text>
-
-    <g fill="#142936" stroke="#345062" stroke-width="2">
-      <rect x="64" y="197" width="374" height="82" rx="12"/>
-      <rect x="64" y="297" width="374" height="82" rx="12"/>
-      <rect x="64" y="397" width="374" height="82" rx="12"/>
-      <rect x="531" y="282" width="307" height="112" rx="12"/>
-      <rect x="925" y="282" width="291" height="112" rx="12"/>
-    </g>
-    <g font-size="25" font-weight="700">
-      <text x="88" y="231" fill="#88e6ce">Behavioral</text>
-      <text x="88" y="331" fill="#adcbff">Chain-of-thought</text>
-      <text x="88" y="431" fill="#e8b7f8">White-box</text>
-      <text x="555" y="324" fill="#f1faf7">Monitor</text>
-      <text x="949" y="324" fill="#f1faf7">Intervention</text>
-    </g>
-    <g fill="#c1d2db" font-size="19">
-      <text x="88" y="257">Inputs, outputs, and actions</text>
-      <text x="88" y="357">Written reasoning traces</text>
-      <text x="88" y="457">Activations and internal features</text>
-      <text x="555" y="355">Detect a defined property</text>
-      <text x="949" y="355">Allow, review, or block</text>
-      <text x="532" y="431" font-size="17">Hybrid approaches combine</text>
-      <text x="532" y="454" font-size="17">or compare signals.</text>
-    </g>
-    <g>
-      <path d="M438 238h31q23 0 23 23v54q0 23 23 23h12" fill="none" stroke="#88e6ce" stroke-width="3"/>
-      <path d="M438 338h89" fill="none" stroke="#adcbff" stroke-width="3"/>
-      <path d="M438 438h31q23 0 23-23v-54q0-23 23-23h12" fill="none" stroke="#e8b7f8" stroke-width="3"/>
-      <path d="M838 338h81" fill="none" stroke="#a5c0ca" stroke-width="3"/>
-    </g>
-    <path d="m516 331 10 7-10 7m391-14 10 7-10 7" fill="none" stroke="#a5c0ca" stroke-width="2"/>
-    <path d="M64 530h1152" stroke="#345062" stroke-width="2"/>
-    <g fill="#c1d2db" font-size="22" font-weight="700">
-      <text x="68" y="576">Training</text><text x="274" y="576">Evaluation</text><text x="511" y="576">Inference</text>
-    </g>
-    <g fill="#88e6ce"><circle cx="222" cy="568" r="4"/><circle cx="458" cy="568" r="4"/></g>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="610" viewBox="0 0 1160 610" role="img" aria-labelledby="title description">
+<title id="title">LLM monitorability by evidence and lifecycle stage</title>
+<desc id="description">Read across each evidence channel to compare examples of monitoring during training, evaluation and inference. Hybrid studies combine or compare channels. Detection and control are separate outcomes.</desc>
+<rect width="1160" height="610" fill="#fffaf0"/>
+<g font-family="Arial, sans-serif" fill="#141829">
+<text x="32" y="57" font-size="36" font-weight="bold">What can a monitor observe?</text>
+<path d="M986 42Q1054 -10 1122 42Q1054 94 986 42Z" fill="none" stroke="#1639bd" stroke-width="3"/>
+<circle cx="1054" cy="42" r="23" fill="#ff571c"/><circle cx="1054" cy="42" r="9"/>
+<path fill="#1738b2" d="M24 94H1136V150H24Z"/>
+<g font-size="21" font-weight="bold" fill="white"><text x="40" y="130">Evidence channel</text><text x="336" y="130">Training</text><text x="606" y="130">Evaluation</text><text x="875" y="130">Inference</text></g>
+<path fill="#eaeefc" d="M24 150H316V542H24Z"/>
+<path fill="#ffebdf" d="M24 444H1136V542H24Z"/>
+<path stroke="#a8afc0" fill="none" d="M316 150V542M586 150V542M855 150V542M24 248H1136M24 346H1136M24 444H1136M24 542H1136"/>
+<g font-size="23" font-weight="bold" fill="#1536ad">
+<text x="40" y="190">Behavioral</text><text x="40" y="288">Chain-of-thought</text><text x="40" y="386">White-box</text><text x="40" y="484" fill="#9b330b">Hybrid</text>
+</g>
+<g font-size="19">
+<text x="40" y="218">Outputs and actions</text>
+<text x="40" y="316">Written reasoning</text>
+<text x="40" y="414">Internal activations</text>
+<text x="40" y="512">Two or more channels</text>
+<text x="336" y="190">Track proxy reward<tspan x="336" dy="26">against task success</tspan></text>
+<text x="606" y="190">Audit completed<tspan x="606" dy="26">agent trajectories</tspan></text>
+<text x="875" y="190">Score a proposed<tspan x="875" dy="26">tool call</tspan></text>
+<text x="336" y="288">Supervise individual<tspan x="336" dy="26">reasoning steps</tspan></text>
+<text x="606" y="288">Test whether a trace<tspan x="606" dy="26">reveals hint use</tspan></text>
+<text x="875" y="288">Flag risky reasoning<tspan x="875" dy="26">before an action</tspan></text>
+<text x="336" y="386">Track probe reliability<tspan x="336" dy="26">across checkpoints</tspan></text>
+<text x="606" y="386">Test probe transfer<tspan x="606" dy="26">on held-out tasks</tspan></text>
+<text x="875" y="386">Score hidden states<tspan x="875" dy="26">during generation</tspan></text>
+<text x="336" y="484">Track learned bias in<tspan x="336" dy="26">traces and activations</tspan></text>
+<text x="606" y="484">Compare probes with<tspan x="606" dy="26">matched text baselines</tspan></text>
+<text x="875" y="484">Route probe alerts<tspan x="875" dy="26">to transcript review</tspan></text>
+<text x="32" y="583" font-weight="bold">Measure detection</text><text x="219" y="583">Recall at a fixed false-positive rate</text>
+<text x="597" y="583" font-weight="bold">Measure control</text><text x="758" y="583">Task success and harm after intervention</text>
+</g></g></svg>
